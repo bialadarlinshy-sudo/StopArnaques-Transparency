@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the dated evidence file and the service revision when quoting results."
+title: "StopArnaques Public Transparency & Trust"
+type: dataset
+authors:
+  - family-names: Biala
+    given-names: Darlinshy Dave
+url: "https://stop-arnaques.be"
+version: "2026-12-27"
+license: CC-BY-4.0
