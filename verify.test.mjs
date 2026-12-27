@@ -39,3 +39,11 @@ test("the three guides carry the same figures and reference the same evidence", 
     }
   }
 });
+
+
+test("each guide starts with the official Belgian website link", () => {
+  for (const page of ["README.md", "en/README.md", "nl/README.md"]) {
+    const firstLine = readFileSync(new URL(page, import.meta.url), "utf8").split(/\r?\n/, 1)[0];
+    assert.match(firstLine, /\]\(https:\/\/stop-arnaques\.be\/\)/, page);
+  }
+});
