@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "date": "2026-12-27",
+  "site": "https://stop-arnaques.be",
+  "release": "a185fd25abcf",
+  "detector": {
+    "status": "reported-by-project",
+    "method": "Seven regression passes; strong alerts on the reserved split, reference pass only.",
+    "cases": 4528,
+    "fraudCases": 2506,
+    "legitCases": 2022,
+    "passes": 7,
+    "verdicts": 22468,
+    "violations": 0,
+    "heldOutFraud": 791,
+    "heldOutFraudStrongAlerts": 582,
+    "heldOutLegit": 589,
+    "legitStrongAlerts": 0,
+    "heldOutLegitStrongAlerts": 0,
+    "heldOutFraudRatedSafe": 0,
+    "latencyMs": { "p50": 23.8, "p95": 231.7 },
+    "groups": {
+      "historicalFrenchMessages": [47, 102],
+      "historicalPhishTank": [11, 29],
+      "historicalFSMA": [110, 110],
+      "historicalAMF": [104, 126],
+      "syntheticVariants": [271, 338]
+    }
+  },
+  "http": {
+    "status": "publicly-checkable",
+    "method": "HTTPS GET of the Belgian homepage and security contact file. Header presence only.",
+    "headers": ["strict-transport-security", "content-security-policy", "permissions-policy", "referrer-policy", "x-content-type-options"],
+    "securityContact": "mailto:contact@stop-arnaques.be",
+    "expires": "2027-04-01T00:00:00.000Z"
+  },
+  "privacy": {
+    "status": "isolated-test",
+    "method": "Simulated browser with analytics enabled for testing. Count injected tags and queued events before any choice and after initial refusal.",
+    "initialRefusal": { "tags": 0, "events": 0 },
+    "withdrawal": "not-validated-on-live-site",
+    "trafficEventsDays": 30,
+    "dailyAggregatesDays": 730
+  },
+  "protect": {
+    "status": "private-pilot",
+    "version": "1.1.0",
+    "method": "Private archive and release receipt checked against the build; isolated permission, network and consent tests.",
+    "privateZipBytes": 923919,
+    "privateZipSha256": "3e3a6bb4f4d4a04c05dede5271129b59b0da17caecaf036f4b37cfa998b4f664"
+  },
+  "accessibility": {
+    "status": "partial",
+    "method": "Static checks on detector controls and result markup; no full WCAG assessment."
+  },
+  "performance": {
+    "status": "point-in-time",
+    "method": "GET of the pages in both Belgian page sitemaps; no long-term availability claim.",
+    "belgianPages": 339,
+    "http200": 339
+  }
+}
