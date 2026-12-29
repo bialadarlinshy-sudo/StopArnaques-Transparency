@@ -1,5 +1,7 @@
 **Official website: [stop-arnaques.be](https://stop-arnaques.be/)**
 
+**29 December 2026 — Research:** [new internal results and limitations](../evidence/2026-12-29-research.md). The production snapshot below is unchanged.
+
 # StopArnaques · Transparency and commitments
 
 [Français](../README.md) · [Nederlands](../nl/README.md) · [Author](../AUTHORS.md) · [Report a security issue](../SECURITY.md)
