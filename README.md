@@ -1,5 +1,7 @@
 **Site officiel : [stop-arnaques.be](https://stop-arnaques.be/)**
 
+**29 décembre 2026 — Recherche :** [nouveaux résultats internes et limites](evidence/2026-12-29-research.md). Le relevé de production ci-dessous reste inchangé.
+
 # StopArnaques · Transparence et engagements
 
 [English](en/README.md) · [Nederlands](nl/README.md) · [Auteur](AUTHORS.md) · [Signaler un problème de sécurité](SECURITY.md)
