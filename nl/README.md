@@ -1,5 +1,7 @@
 **Officiële website: [stop-arnaques.be](https://stop-arnaques.be/)**
 
+**29 december 2026 — Onderzoek:** [nieuwe interne resultaten en beperkingen](../evidence/2026-12-29-research.md). De productiemomentopname hieronder blijft ongewijzigd.
+
 # StopArnaques · Transparantie en afspraken
 
 [Français](../README.md) · [English](../en/README.md) · [Auteur](../AUTHORS.md) · [Een veiligheidsprobleem melden](../SECURITY.md)
